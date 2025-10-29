@@ -1,7 +1,7 @@
 [text](url)Welcome to the VEGA-Testing- wiki!
 <!DOCTYPE html>
 <html>
-    <title> KARNATAKA </title>
+<title> KARNATAKA </title>
 </head>
 <body>
     <h1>Tools and links: </h1>
